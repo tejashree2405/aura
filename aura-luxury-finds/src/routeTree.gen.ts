@@ -9,64 +9,39 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as RecommendationsRouteImport } from './routes/recommendations'
-import { Route as ProfileRouteImport } from './routes/profile'
-import { Route as CheckoutRouteImport } from './routes/checkout'
-import { Route as BagRouteImport } from './routes/bag'
-import { Route as AskAuraRouteImport } from './routes/ask-aura'
-import { Route as AppointmentsRouteImport } from './routes/appointments'
-import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as SalonsIndexRouteImport } from './routes/salons.index'
-import { Route as OrdersIndexRouteImport } from './routes/orders.index'
-import { Route as MarketplaceIndexRouteImport } from './routes/marketplace.index'
-import { Route as JournalIndexRouteImport } from './routes/journal.index'
-import { Route as SalonsSlugRouteImport } from './routes/salons.$slug'
-import { Route as SalonSignupRouteImport } from './routes/salon.signup'
-import { Route as SalonProfileRouteImport } from './routes/salon.profile'
-import { Route as SalonLoginRouteImport } from './routes/salon.login'
-import { Route as SalonDashboardRouteImport } from './routes/salon.dashboard'
-import { Route as OrdersOrderIdRouteImport } from './routes/orders.$orderId'
-import { Route as MarketplaceCategoryRouteImport } from './routes/marketplace.$category'
-import { Route as JournalCategoryRouteImport } from './routes/journal.$category'
-import { Route as AuthSignupRouteImport } from './routes/auth.signup'
-import { Route as AuthLoginRouteImport } from './routes/auth.login'
-import { Route as AskAuraConversationIdRouteImport } from './routes/ask-aura.$conversationId'
-import { Route as AdminLoginRouteImport } from './routes/admin.login'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as AppointmentsRouteImport } from './routes/appointments'
+import { Route as AskAuraRouteImport } from './routes/ask-aura'
+import { Route as BagRouteImport } from './routes/bag'
+import { Route as CheckoutRouteImport } from './routes/checkout'
+import { Route as ProfileRouteImport } from './routes/profile'
+import { Route as RecommendationsRouteImport } from './routes/recommendations'
 import { Route as AdminDashboardRouteImport } from './routes/admin.dashboard'
-import { Route as SalonsServiceServiceRouteImport } from './routes/salons.service.$service'
-import { Route as SalonsAreaAreaRouteImport } from './routes/salons.area.$area'
-import { Route as MarketplaceProductSlugRouteImport } from './routes/marketplace.product.$slug'
+import { Route as AdminLoginRouteImport } from './routes/admin.login'
+import { Route as AskAuraConversationIdRouteImport } from './routes/ask-aura.$conversationId'
+import { Route as AuthLoginRouteImport } from './routes/auth.login'
+import { Route as AuthSignupRouteImport } from './routes/auth.signup'
+import { Route as JournalIndexRouteImport } from './routes/journal.index'
+import { Route as JournalCategoryRouteImport } from './routes/journal.$category'
+import { Route as MarketplaceIndexRouteImport } from './routes/marketplace.index'
+import { Route as MarketplaceCategoryRouteImport } from './routes/marketplace.$category'
+import { Route as OrdersIndexRouteImport } from './routes/orders.index'
+import { Route as OrdersOrderIdRouteImport } from './routes/orders.$orderId'
+import { Route as SalonDashboardRouteImport } from './routes/salon.dashboard'
+import { Route as SalonLoginRouteImport } from './routes/salon.login'
+import { Route as SalonProfileRouteImport } from './routes/salon.profile'
+import { Route as SalonSignupRouteImport } from './routes/salon.signup'
+import { Route as SalonsIndexRouteImport } from './routes/salons.index'
+import { Route as SalonsSlugRouteImport } from './routes/salons.$slug'
 import { Route as JournalArticleSlugRouteImport } from './routes/journal.article.$slug'
+import { Route as MarketplaceProductSlugRouteImport } from './routes/marketplace.product.$slug'
+import { Route as SalonsAreaAreaRouteImport } from './routes/salons.area.$area'
+import { Route as SalonsServiceServiceRouteImport } from './routes/salons.service.$service'
 
-const RecommendationsRoute = RecommendationsRouteImport.update({
-  id: '/recommendations',
-  path: '/recommendations',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ProfileRoute = ProfileRouteImport.update({
-  id: '/profile',
-  path: '/profile',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CheckoutRoute = CheckoutRouteImport.update({
-  id: '/checkout',
-  path: '/checkout',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const BagRoute = BagRouteImport.update({
-  id: '/bag',
-  path: '/bag',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AskAuraRoute = AskAuraRouteImport.update({
-  id: '/ask-aura',
-  path: '/ask-aura',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AppointmentsRoute = AppointmentsRouteImport.update({
-  id: '/appointments',
-  path: '/appointments',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AboutRoute = AboutRouteImport.update({
@@ -74,89 +49,34 @@ const AboutRoute = AboutRouteImport.update({
   path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const AppointmentsRoute = AppointmentsRouteImport.update({
+  id: '/appointments',
+  path: '/appointments',
   getParentRoute: () => rootRouteImport,
 } as any)
-const SalonsIndexRoute = SalonsIndexRouteImport.update({
-  id: '/salons/',
-  path: '/salons/',
+const AskAuraRoute = AskAuraRouteImport.update({
+  id: '/ask-aura',
+  path: '/ask-aura',
   getParentRoute: () => rootRouteImport,
 } as any)
-const OrdersIndexRoute = OrdersIndexRouteImport.update({
-  id: '/orders/',
-  path: '/orders/',
+const BagRoute = BagRouteImport.update({
+  id: '/bag',
+  path: '/bag',
   getParentRoute: () => rootRouteImport,
 } as any)
-const MarketplaceIndexRoute = MarketplaceIndexRouteImport.update({
-  id: '/marketplace/',
-  path: '/marketplace/',
+const CheckoutRoute = CheckoutRouteImport.update({
+  id: '/checkout',
+  path: '/checkout',
   getParentRoute: () => rootRouteImport,
 } as any)
-const JournalIndexRoute = JournalIndexRouteImport.update({
-  id: '/journal/',
-  path: '/journal/',
+const ProfileRoute = ProfileRouteImport.update({
+  id: '/profile',
+  path: '/profile',
   getParentRoute: () => rootRouteImport,
 } as any)
-const SalonsSlugRoute = SalonsSlugRouteImport.update({
-  id: '/salons/$slug',
-  path: '/salons/$slug',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SalonSignupRoute = SalonSignupRouteImport.update({
-  id: '/salon/signup',
-  path: '/salon/signup',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SalonProfileRoute = SalonProfileRouteImport.update({
-  id: '/salon/profile',
-  path: '/salon/profile',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SalonLoginRoute = SalonLoginRouteImport.update({
-  id: '/salon/login',
-  path: '/salon/login',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SalonDashboardRoute = SalonDashboardRouteImport.update({
-  id: '/salon/dashboard',
-  path: '/salon/dashboard',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const OrdersOrderIdRoute = OrdersOrderIdRouteImport.update({
-  id: '/orders/$orderId',
-  path: '/orders/$orderId',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MarketplaceCategoryRoute = MarketplaceCategoryRouteImport.update({
-  id: '/marketplace/$category',
-  path: '/marketplace/$category',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const JournalCategoryRoute = JournalCategoryRouteImport.update({
-  id: '/journal/$category',
-  path: '/journal/$category',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AuthSignupRoute = AuthSignupRouteImport.update({
-  id: '/auth/signup',
-  path: '/auth/signup',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AuthLoginRoute = AuthLoginRouteImport.update({
-  id: '/auth/login',
-  path: '/auth/login',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AskAuraConversationIdRoute = AskAuraConversationIdRouteImport.update({
-  id: '/$conversationId',
-  path: '/$conversationId',
-  getParentRoute: () => AskAuraRoute,
-} as any)
-const AdminLoginRoute = AdminLoginRouteImport.update({
-  id: '/admin/login',
-  path: '/admin/login',
+const RecommendationsRoute = RecommendationsRouteImport.update({
+  id: '/recommendations',
+  path: '/recommendations',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdminDashboardRoute = AdminDashboardRouteImport.update({
@@ -164,14 +84,89 @@ const AdminDashboardRoute = AdminDashboardRouteImport.update({
   path: '/admin/dashboard',
   getParentRoute: () => rootRouteImport,
 } as any)
-const SalonsServiceServiceRoute = SalonsServiceServiceRouteImport.update({
-  id: '/salons/service/$service',
-  path: '/salons/service/$service',
+const AdminLoginRoute = AdminLoginRouteImport.update({
+  id: '/admin/login',
+  path: '/admin/login',
   getParentRoute: () => rootRouteImport,
 } as any)
-const SalonsAreaAreaRoute = SalonsAreaAreaRouteImport.update({
-  id: '/salons/area/$area',
-  path: '/salons/area/$area',
+const AskAuraConversationIdRoute = AskAuraConversationIdRouteImport.update({
+  id: '/$conversationId',
+  path: '/$conversationId',
+  getParentRoute: () => AskAuraRoute,
+} as any)
+const AuthLoginRoute = AuthLoginRouteImport.update({
+  id: '/auth/login',
+  path: '/auth/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthSignupRoute = AuthSignupRouteImport.update({
+  id: '/auth/signup',
+  path: '/auth/signup',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JournalIndexRoute = JournalIndexRouteImport.update({
+  id: '/journal/',
+  path: '/journal/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JournalCategoryRoute = JournalCategoryRouteImport.update({
+  id: '/journal/$category',
+  path: '/journal/$category',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MarketplaceIndexRoute = MarketplaceIndexRouteImport.update({
+  id: '/marketplace/',
+  path: '/marketplace/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MarketplaceCategoryRoute = MarketplaceCategoryRouteImport.update({
+  id: '/marketplace/$category',
+  path: '/marketplace/$category',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OrdersIndexRoute = OrdersIndexRouteImport.update({
+  id: '/orders/',
+  path: '/orders/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OrdersOrderIdRoute = OrdersOrderIdRouteImport.update({
+  id: '/orders/$orderId',
+  path: '/orders/$orderId',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SalonDashboardRoute = SalonDashboardRouteImport.update({
+  id: '/salon/dashboard',
+  path: '/salon/dashboard',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SalonLoginRoute = SalonLoginRouteImport.update({
+  id: '/salon/login',
+  path: '/salon/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SalonProfileRoute = SalonProfileRouteImport.update({
+  id: '/salon/profile',
+  path: '/salon/profile',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SalonSignupRoute = SalonSignupRouteImport.update({
+  id: '/salon/signup',
+  path: '/salon/signup',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SalonsIndexRoute = SalonsIndexRouteImport.update({
+  id: '/salons/',
+  path: '/salons/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SalonsSlugRoute = SalonsSlugRouteImport.update({
+  id: '/salons/$slug',
+  path: '/salons/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JournalArticleSlugRoute = JournalArticleSlugRouteImport.update({
+  id: '/journal/article/$slug',
+  path: '/journal/article/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MarketplaceProductSlugRoute = MarketplaceProductSlugRouteImport.update({
@@ -179,9 +174,14 @@ const MarketplaceProductSlugRoute = MarketplaceProductSlugRouteImport.update({
   path: '/marketplace/product/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
-const JournalArticleSlugRoute = JournalArticleSlugRouteImport.update({
-  id: '/journal/article/$slug',
-  path: '/journal/article/$slug',
+const SalonsAreaAreaRoute = SalonsAreaAreaRouteImport.update({
+  id: '/salons/area/$area',
+  path: '/salons/area/$area',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SalonsServiceServiceRoute = SalonsServiceServiceRouteImport.update({
+  id: '/salons/service/$service',
+  path: '/salons/service/$service',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -408,46 +408,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/recommendations': {
-      id: '/recommendations'
-      path: '/recommendations'
-      fullPath: '/recommendations'
-      preLoaderRoute: typeof RecommendationsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/profile': {
-      id: '/profile'
-      path: '/profile'
-      fullPath: '/profile'
-      preLoaderRoute: typeof ProfileRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/checkout': {
-      id: '/checkout'
-      path: '/checkout'
-      fullPath: '/checkout'
-      preLoaderRoute: typeof CheckoutRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/bag': {
-      id: '/bag'
-      path: '/bag'
-      fullPath: '/bag'
-      preLoaderRoute: typeof BagRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ask-aura': {
-      id: '/ask-aura'
-      path: '/ask-aura'
-      fullPath: '/ask-aura'
-      preLoaderRoute: typeof AskAuraRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/appointments': {
-      id: '/appointments'
-      path: '/appointments'
-      fullPath: '/appointments'
-      preLoaderRoute: typeof AppointmentsRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/about': {
@@ -457,123 +422,46 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/appointments': {
+      id: '/appointments'
+      path: '/appointments'
+      fullPath: '/appointments'
+      preLoaderRoute: typeof AppointmentsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/salons/': {
-      id: '/salons/'
-      path: '/salons'
-      fullPath: '/salons/'
-      preLoaderRoute: typeof SalonsIndexRouteImport
+    '/ask-aura': {
+      id: '/ask-aura'
+      path: '/ask-aura'
+      fullPath: '/ask-aura'
+      preLoaderRoute: typeof AskAuraRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/orders/': {
-      id: '/orders/'
-      path: '/orders'
-      fullPath: '/orders/'
-      preLoaderRoute: typeof OrdersIndexRouteImport
+    '/bag': {
+      id: '/bag'
+      path: '/bag'
+      fullPath: '/bag'
+      preLoaderRoute: typeof BagRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/marketplace/': {
-      id: '/marketplace/'
-      path: '/marketplace'
-      fullPath: '/marketplace/'
-      preLoaderRoute: typeof MarketplaceIndexRouteImport
+    '/checkout': {
+      id: '/checkout'
+      path: '/checkout'
+      fullPath: '/checkout'
+      preLoaderRoute: typeof CheckoutRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/journal/': {
-      id: '/journal/'
-      path: '/journal'
-      fullPath: '/journal/'
-      preLoaderRoute: typeof JournalIndexRouteImport
+    '/profile': {
+      id: '/profile'
+      path: '/profile'
+      fullPath: '/profile'
+      preLoaderRoute: typeof ProfileRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/salons/$slug': {
-      id: '/salons/$slug'
-      path: '/salons/$slug'
-      fullPath: '/salons/$slug'
-      preLoaderRoute: typeof SalonsSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/salon/signup': {
-      id: '/salon/signup'
-      path: '/salon/signup'
-      fullPath: '/salon/signup'
-      preLoaderRoute: typeof SalonSignupRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/salon/profile': {
-      id: '/salon/profile'
-      path: '/salon/profile'
-      fullPath: '/salon/profile'
-      preLoaderRoute: typeof SalonProfileRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/salon/login': {
-      id: '/salon/login'
-      path: '/salon/login'
-      fullPath: '/salon/login'
-      preLoaderRoute: typeof SalonLoginRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/salon/dashboard': {
-      id: '/salon/dashboard'
-      path: '/salon/dashboard'
-      fullPath: '/salon/dashboard'
-      preLoaderRoute: typeof SalonDashboardRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/orders/$orderId': {
-      id: '/orders/$orderId'
-      path: '/orders/$orderId'
-      fullPath: '/orders/$orderId'
-      preLoaderRoute: typeof OrdersOrderIdRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/marketplace/$category': {
-      id: '/marketplace/$category'
-      path: '/marketplace/$category'
-      fullPath: '/marketplace/$category'
-      preLoaderRoute: typeof MarketplaceCategoryRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/journal/$category': {
-      id: '/journal/$category'
-      path: '/journal/$category'
-      fullPath: '/journal/$category'
-      preLoaderRoute: typeof JournalCategoryRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/auth/signup': {
-      id: '/auth/signup'
-      path: '/auth/signup'
-      fullPath: '/auth/signup'
-      preLoaderRoute: typeof AuthSignupRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/auth/login': {
-      id: '/auth/login'
-      path: '/auth/login'
-      fullPath: '/auth/login'
-      preLoaderRoute: typeof AuthLoginRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ask-aura/$conversationId': {
-      id: '/ask-aura/$conversationId'
-      path: '/$conversationId'
-      fullPath: '/ask-aura/$conversationId'
-      preLoaderRoute: typeof AskAuraConversationIdRouteImport
-      parentRoute: typeof AskAuraRoute
-    }
-    '/admin/login': {
-      id: '/admin/login'
-      path: '/admin/login'
-      fullPath: '/admin/login'
-      preLoaderRoute: typeof AdminLoginRouteImport
+    '/recommendations': {
+      id: '/recommendations'
+      path: '/recommendations'
+      fullPath: '/recommendations'
+      preLoaderRoute: typeof RecommendationsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/admin/dashboard': {
@@ -583,18 +471,123 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminDashboardRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/salons/service/$service': {
-      id: '/salons/service/$service'
-      path: '/salons/service/$service'
-      fullPath: '/salons/service/$service'
-      preLoaderRoute: typeof SalonsServiceServiceRouteImport
+    '/admin/login': {
+      id: '/admin/login'
+      path: '/admin/login'
+      fullPath: '/admin/login'
+      preLoaderRoute: typeof AdminLoginRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/salons/area/$area': {
-      id: '/salons/area/$area'
-      path: '/salons/area/$area'
-      fullPath: '/salons/area/$area'
-      preLoaderRoute: typeof SalonsAreaAreaRouteImport
+    '/ask-aura/$conversationId': {
+      id: '/ask-aura/$conversationId'
+      path: '/$conversationId'
+      fullPath: '/ask-aura/$conversationId'
+      preLoaderRoute: typeof AskAuraConversationIdRouteImport
+      parentRoute: typeof AskAuraRoute
+    }
+    '/auth/login': {
+      id: '/auth/login'
+      path: '/auth/login'
+      fullPath: '/auth/login'
+      preLoaderRoute: typeof AuthLoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/auth/signup': {
+      id: '/auth/signup'
+      path: '/auth/signup'
+      fullPath: '/auth/signup'
+      preLoaderRoute: typeof AuthSignupRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/journal/': {
+      id: '/journal/'
+      path: '/journal'
+      fullPath: '/journal/'
+      preLoaderRoute: typeof JournalIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/journal/$category': {
+      id: '/journal/$category'
+      path: '/journal/$category'
+      fullPath: '/journal/$category'
+      preLoaderRoute: typeof JournalCategoryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/marketplace/': {
+      id: '/marketplace/'
+      path: '/marketplace'
+      fullPath: '/marketplace/'
+      preLoaderRoute: typeof MarketplaceIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/marketplace/$category': {
+      id: '/marketplace/$category'
+      path: '/marketplace/$category'
+      fullPath: '/marketplace/$category'
+      preLoaderRoute: typeof MarketplaceCategoryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/orders/': {
+      id: '/orders/'
+      path: '/orders'
+      fullPath: '/orders/'
+      preLoaderRoute: typeof OrdersIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/orders/$orderId': {
+      id: '/orders/$orderId'
+      path: '/orders/$orderId'
+      fullPath: '/orders/$orderId'
+      preLoaderRoute: typeof OrdersOrderIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/salon/dashboard': {
+      id: '/salon/dashboard'
+      path: '/salon/dashboard'
+      fullPath: '/salon/dashboard'
+      preLoaderRoute: typeof SalonDashboardRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/salon/login': {
+      id: '/salon/login'
+      path: '/salon/login'
+      fullPath: '/salon/login'
+      preLoaderRoute: typeof SalonLoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/salon/profile': {
+      id: '/salon/profile'
+      path: '/salon/profile'
+      fullPath: '/salon/profile'
+      preLoaderRoute: typeof SalonProfileRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/salon/signup': {
+      id: '/salon/signup'
+      path: '/salon/signup'
+      fullPath: '/salon/signup'
+      preLoaderRoute: typeof SalonSignupRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/salons/': {
+      id: '/salons/'
+      path: '/salons'
+      fullPath: '/salons/'
+      preLoaderRoute: typeof SalonsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/salons/$slug': {
+      id: '/salons/$slug'
+      path: '/salons/$slug'
+      fullPath: '/salons/$slug'
+      preLoaderRoute: typeof SalonsSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/journal/article/$slug': {
+      id: '/journal/article/$slug'
+      path: '/journal/article/$slug'
+      fullPath: '/journal/article/$slug'
+      preLoaderRoute: typeof JournalArticleSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/marketplace/product/$slug': {
@@ -604,11 +597,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MarketplaceProductSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/journal/article/$slug': {
-      id: '/journal/article/$slug'
-      path: '/journal/article/$slug'
-      fullPath: '/journal/article/$slug'
-      preLoaderRoute: typeof JournalArticleSlugRouteImport
+    '/salons/area/$area': {
+      id: '/salons/area/$area'
+      path: '/salons/area/$area'
+      fullPath: '/salons/area/$area'
+      preLoaderRoute: typeof SalonsAreaAreaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/salons/service/$service': {
+      id: '/salons/service/$service'
+      path: '/salons/service/$service'
+      fullPath: '/salons/service/$service'
+      preLoaderRoute: typeof SalonsServiceServiceRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
