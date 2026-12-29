@@ -1,17 +1,17 @@
 # AÛRA — AI-Powered Luxury Beauty Concierge Platform
 
-<p align="center">
-  <img src="./screenshots/hero.png" width="100%">
-</p>
+\<p align="center">
+&#x20; \<img src="./screenshots/hero.png" width="100%">
+\</p>
 
-<p align="center">
-  <strong>Luxury Beauty Discovery • AI Concierge • Salon Marketplace • Beauty Marketplace • Editorial Beauty Journal</strong>
-</p>
+\<p align="center">
+&#x20; \<strong>Luxury Beauty Discovery • AI Concierge • Salon Marketplace • Beauty Marketplace • Editorial Beauty Journal\</strong>
+\</p>
 
-<p align="center">
-  <a href="https://aura-1l6rc4hnk-tejashreeapsb-9578s-projects.vercel.app/">Live Application</a> |
-  <a href="https://github.com/tejashree2405/aura">Source Code</a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://aura-pearl-six.vercel.app/](https://aura-pearl-six.vercel.app/)">Live Application\</a> |
+&#x20; \<a href="[https://github.com/tejashree2405/aura](https://github.com/tejashree2405/aura)">Source Code\</a>
+\</p>
 
 ---
 
@@ -19,15 +19,15 @@
 
 ### Frontend
 
-https://aura-1l6rc4hnk-tejashreeapsb-9578s-projects.vercel.app/
+[https://aura-pearl-six.vercel.app/](https://aura-pearl-six.vercel.app/)
 
 ### Backend API
 
-https://aura-production-6fdf.up.railway.app/health
+[https://aura-backend-rbpm.onrender.com/health](https://aura-backend-rbpm.onrender.com/health)
 
 ### GitHub Repository
 
-https://github.com/tejashree2405/aura
+[https://github.com/tejashree2405/aura](https://github.com/tejashree2405/aura)
 
 ---
 
@@ -79,9 +79,7 @@ Secure user authentication powered by JWT and HTTP-only cookies.
 - Persistent Sessions
 - User Profile Management
 
-<p align="center">
-  <img src="./screenshots/login.png" width="48%">
-</p>
+\<p align="center">   \<img src="./screenshots/login.png" width="48%"> \</p>
 
 ---
 
@@ -100,19 +98,21 @@ Users can interact with an intelligent beauty concierge capable of providing:
 
 ### Features
 
+- AI-powered conversational assistance
 - Conversation History
 - Session Management
 - Search Previous Consultations
 - Beauty Profile Integration
 - Persistent AI Conversations
+- Role-based AI assistance for users, salons, and administrators
 
-<p align="center">
-  <img src="./screenshots/ai-home.png" width="100%">
-</p>
+\<p align="center">
+&#x20; \<img src="./screenshots/ai-home.png" width="100%">
+\</p>
 
-<p align="center">
-  <img src="./screenshots/ai-chat.png" width="100%">
-</p>
+\<p align="center">
+&#x20; \<img src="./screenshots/ai-chat.png" width="100%">
+\</p>
 
 ---
 
@@ -129,13 +129,13 @@ Luxury salon marketplace experience.
 - Appointment Booking
 - Personalized Recommendations
 
-<p align="center">
-  <img src="./screenshots/salons.png" width="100%">
-</p>
+\<p align="center">
+&#x20; \<img src="./screenshots/salons.png" width="100%">
+\</p>
 
-<p align="center">
-  <img src="./screenshots/salon-detail.png" width="100%">
-</p>
+\<p align="center">
+&#x20; \<img src="./screenshots/salon-detail.png" width="100%">
+\</p>
 
 ---
 
@@ -152,13 +152,13 @@ Curated beauty product discovery and management.
 - Shopping Experience
 - Order Creation
 
-<p align="center">
-  <img src="./screenshots/products.png" width="100%">
-</p>
+\<p align="center">
+&#x20; \<img src="./screenshots/products.png" width="100%">
+\</p>
 
-<p align="center">
-  <img src="./screenshots/product-detail.png" width="100%">
-</p>
+\<p align="center">
+&#x20; \<img src="./screenshots/product-detail.png" width="100%">
+\</p>
 
 ---
 
@@ -174,9 +174,9 @@ Editorial beauty content experience.
 - Bridal Beauty
 - Luxury Beauty
 
-<p align="center">
-  <img src="./screenshots/journal.png" width="100%">
-</p>
+\<p align="center">
+&#x20; \<img src="./screenshots/journal.png" width="100%">
+\</p>
 
 ---
 
@@ -193,9 +193,9 @@ Personalized user experience.
 - Profile Image Upload
 - Session History
 
-<p align="center">
-  <img src="./screenshots/profile.png" width="100%">
-</p>
+\<p align="center">
+&#x20; \<img src="./screenshots/profile.png" width="100%">
+\</p>
 
 ---
 
@@ -232,36 +232,40 @@ Complete administrative management system.
 - Update Order Status
 - Monitor Orders
 
-<p align="center">
-  <img src="./screenshots/admin-dashboard.png" width="100%">
-</p>
+\<p align="center">
+&#x20; \<img src="./screenshots/admin-dashboard.png" width="100%">
+\</p>
 
 ---
 
 # System Architecture
 
 ```text
-┌───────────────────────────────┐
-│          Frontend             │
-│ React + TypeScript + Vite     │
-└───────────────┬───────────────┘
-                │
-                ▼
-┌───────────────────────────────┐
-│      Express Backend API      │
-│        Node.js Server         │
-└───────────────┬───────────────┘
-                │
-     ┌──────────┼──────────┐
-     ▼          ▼          ▼
-
- PostgreSQL   Cloudinary   Groq AI
-    Neon        Media       LLM
-
-     │
-     ▼
-
- Prisma ORM
+┌────────────────────────────────────┐
+│             Frontend               │
+│ React 19 + TypeScript              │
+│ TanStack Start + Vite              │
+│ Tailwind CSS                       │
+└──────────────────┬─────────────────┘
+                   │
+                   │ REST API
+                   ▼
+┌────────────────────────────────────┐
+│          Backend API               │
+│       Node.js + Express.js          │
+│          TypeScript                │
+└──────────────────┬─────────────────┘
+                   │
+        ┌──────────┼───────────┐
+        ▼          ▼           ▼
+   PostgreSQL   Cloudinary    Groq API
+     Neon        Media       AI Models
+        │
+        ▼
+   Prisma ORM
+        │
+        ▼
+   Database Operations
 ```
 
 ---
@@ -272,8 +276,9 @@ Complete administrative management system.
 
 - React 19
 - TypeScript
-- Vite
+- TanStack Start
 - TanStack Router
+- Vite
 - Tailwind CSS
 - Shadcn UI
 - Radix UI
@@ -284,6 +289,7 @@ Complete administrative management system.
 - Node.js
 - Express.js
 - TypeScript
+- REST API
 
 ## Database
 
@@ -303,7 +309,11 @@ Complete administrative management system.
 ## AI
 
 - Groq API
-- Llama 3.3 70B Versatile
+- OpenAI GPT-OSS 120B (`openai/gpt-oss-120b`)
+- Groq Chat Completions API
+- Context-aware conversational AI
+- Beauty profile integration
+- Role-based system prompts
 
 ## Media Storage
 
@@ -311,14 +321,16 @@ Complete administrative management system.
 
 ## Deployment
 
-- Vercel
-- Railway
-- Neon
-- Cloudinary
+- Vercel (Frontend)
+- Render (Backend)
+- Neon PostgreSQL (Database)
+- Cloudinary (Media Storage)
 
 ---
 
 # Database Models
+
+The platform uses Prisma ORM with PostgreSQL for persistent data management.
 
 ## User
 
@@ -397,6 +409,8 @@ createdAt
 
 # API Endpoints
 
+The backend exposes REST API endpoints for authentication, AI conversations, user management, marketplace operations, appointments, and administration.
+
 ## Authentication
 
 ```http
@@ -456,12 +470,20 @@ GET /admin/salons
 
 # Environment Variables
 
+Environment variables must be configured separately for the frontend and backend.
+
 ## Frontend
 
 ```env
 VITE_API_URL=
-VITE_SUPABASE_URL=
-VITE_SUPABASE_PUBLISHABLE_KEY=
+```
+
+Set `VITE_API_URL` to the backend API base URL.
+
+For the deployed application:
+
+```env
+VITE_API_URL=https://aura-backend-rbpm.onrender.com
 ```
 
 ## Backend
@@ -473,75 +495,127 @@ GROQ_API_KEY=
 CLOUDINARY_CLOUD_NAME=
 CLOUDINARY_API_KEY=
 CLOUDINARY_API_SECRET=
+CORS_ORIGIN=
 ```
+
+`CORS_ORIGIN` should contain the frontend origin permitted to access the backend.
+
+Production frontend:
+
+```env
+CORS_ORIGIN=https://aura-pearl-six.vercel.app
+```
+
+**Note:** Never commit actual API keys, database credentials, or JWT secrets to the repository.
 
 ---
 
 # Local Installation
 
-Clone the repository
+## 1. Clone the Repository
 
 ```bash
 git clone https://github.com/tejashree2405/aura.git
 cd aura
 ```
 
-Install frontend dependencies
+## 2. Setup Frontend
+
+Navigate to the frontend directory:
+
+```bash
+cd aura-luxury-finds
+```
+
+Install dependencies:
 
 ```bash
 npm install
 ```
 
-Run frontend
+Create a `.env` file and configure the backend API URL:
+
+```env
+VITE_API_URL=http://localhost:3004
+```
+
+Start the frontend development server:
 
 ```bash
 npm run dev
 ```
 
-Setup backend
+## 3. Setup Backend
+
+Open a separate terminal and navigate to the backend directory:
 
 ```bash
-cd backend
+cd aura/backend
+```
+
+Install dependencies:
+
+```bash
 npm install
 ```
 
-Generate Prisma client
+Create a `.env` file containing the required backend environment variables.
+
+Generate the Prisma client:
 
 ```bash
 npx prisma generate
 ```
 
-Run migrations
+Run database migrations:
 
 ```bash
 npx prisma migrate deploy
 ```
 
-Start backend
+Start the backend development server:
 
 ```bash
 npm run dev
 ```
 
+The frontend and backend can now run independently in their respective terminals.
+
 ---
 
 # Deployment
 
-### Frontend
+### Frontend — Vercel
 
-Hosted on Vercel
+The frontend is deployed on Vercel with production builds connected to the GitHub repository.
 
-### Backend
+Live URL:
 
-Hosted on Railway
+[https://aura-pearl-six.vercel.app/](https://aura-pearl-six.vercel.app/)
 
-### Database
+### Backend — Render
 
-Hosted on Neon PostgreSQL
+The Node.js and Express backend is deployed on Render.
 
-### Media Storage
+API URL:
 
-Hosted on Cloudinary
+[https://aura-backend-rbpm.onrender.com](https://aura-backend-rbpm.onrender.com)
+
+Health Check:
+
+[https://aura-backend-rbpm.onrender.com/health](https://aura-backend-rbpm.onrender.com/health)
+
+### Database — Neon
+
+PostgreSQL database hosted on Neon and accessed through Prisma ORM.
+
+### Media Storage — Cloudinary
+
+Cloudinary handles image and media storage for the application.
+
+### AI Infrastructure — Groq
+
+The AI concierge uses Groq's API for conversational AI inference.
 
 ---
 
@@ -561,12 +635,17 @@ Hosted on Cloudinary
 # Project Highlights
 
 - Full-Stack Application
-- AI Integration
-- Authentication System
+- AI Integration with Groq
+- Conversational AI Assistant
+- Context-Aware Recommendations
+- Role-Based AI Assistance
+- JWT Authentication
 - Cloud Storage Integration
-- Database Persistence
-- Session Management
+- PostgreSQL Database Persistence
+- Prisma ORM
+- Persistent Conversation Management
 - Admin Dashboard
+- REST API Architecture
 - Modern UI/UX
 - Responsive Design
 - Production Deployment
@@ -577,8 +656,8 @@ Hosted on Cloudinary
 
 **Tejashree Venkatesh**
 
-GitHub: https://github.com/tejashree2405
+GitHub: [https://github.com/tejashree2405](https://github.com/tejashree2405)
 
-LinkedIn: https://www.linkedin.com/in/tejashree-v/
+LinkedIn: [https://www.linkedin.com/in/tejashree-v/](https://www.linkedin.com/in/tejashree-v/)
 
-Live Application: https://aura-1l6rc4hnk-tejashreeapsb-9578s-projects.vercel.app/
+Live Application: [https://aura-pearl-six.vercel.app/](https://aura-pearl-six.vercel.app/)
