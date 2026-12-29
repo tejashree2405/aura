@@ -1,17 +1,17 @@
 # AÛRA — AI-Powered Luxury Beauty Concierge Platform
 
-\<p align="center">
-&#x20; \<img src="./screenshots/hero.png" width="100%">
-\</p>
+<p align="center">
+  <img src="./screenshots/hero.png" width="100%">
+</p>
 
-\<p align="center">
-&#x20; \<strong>Luxury Beauty Discovery • AI Concierge • Salon Marketplace • Beauty Marketplace • Editorial Beauty Journal\</strong>
-\</p>
+<p align="center">
+  <strong>Luxury Beauty Discovery • AI Concierge • Salon Marketplace • Beauty Marketplace • Editorial Beauty Journal</strong>
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://aura-pearl-six.vercel.app/](https://aura-pearl-six.vercel.app/)">Live Application\</a> |
-&#x20; \<a href="[https://github.com/tejashree2405/aura](https://github.com/tejashree2405/aura)">Source Code\</a>
-\</p>
+<p align="center">
+  <a href="https://aura-pearl-six.vercel.app/">Live Application</a> |
+  <a href="https://github.com/tejashree2405/aura">Source Code</a>
+</p>
 
 ---
 
@@ -19,15 +19,15 @@
 
 ### Frontend
 
-[https://aura-pearl-six.vercel.app/](https://aura-pearl-six.vercel.app/)
+https://aura-pearl-six.vercel.app/
 
 ### Backend API
 
-[https://aura-backend-rbpm.onrender.com/health](https://aura-backend-rbpm.onrender.com/health)
+https://aura-backend-rbpm.onrender.com/health
 
 ### GitHub Repository
 
-[https://github.com/tejashree2405/aura](https://github.com/tejashree2405/aura)
+https://github.com/tejashree2405/aura
 
 ---
 
@@ -79,7 +79,9 @@ Secure user authentication powered by JWT and HTTP-only cookies.
 - Persistent Sessions
 - User Profile Management
 
-\<p align="center">   \<img src="./screenshots/login.png" width="48%"> \</p>
+<p align="center">
+  <img src="./screenshots/login.png" width="48%">
+</p>
 
 ---
 
@@ -106,13 +108,13 @@ Users can interact with an intelligent beauty concierge capable of providing:
 - Persistent AI Conversations
 - Role-based AI assistance for users, salons, and administrators
 
-\<p align="center">
-&#x20; \<img src="./screenshots/ai-home.png" width="100%">
-\</p>
+<p align="center">
+  <img src="./screenshots/ai-home.png" width="100%">
+</p>
 
-\<p align="center">
-&#x20; \<img src="./screenshots/ai-chat.png" width="100%">
-\</p>
+<p align="center">
+  <img src="./screenshots/ai-chat.png" width="100%">
+</p>
 
 ---
 
@@ -129,13 +131,13 @@ Luxury salon marketplace experience.
 - Appointment Booking
 - Personalized Recommendations
 
-\<p align="center">
-&#x20; \<img src="./screenshots/salons.png" width="100%">
-\</p>
+<p align="center">
+  <img src="./screenshots/salons.png" width="100%">
+</p>
 
-\<p align="center">
-&#x20; \<img src="./screenshots/salon-detail.png" width="100%">
-\</p>
+<p align="center">
+  <img src="./screenshots/salon-detail.png" width="100%">
+</p>
 
 ---
 
@@ -152,13 +154,13 @@ Curated beauty product discovery and management.
 - Shopping Experience
 - Order Creation
 
-\<p align="center">
-&#x20; \<img src="./screenshots/products.png" width="100%">
-\</p>
+<p align="center">
+  <img src="./screenshots/products.png" width="100%">
+</p>
 
-\<p align="center">
-&#x20; \<img src="./screenshots/product-detail.png" width="100%">
-\</p>
+<p align="center">
+  <img src="./screenshots/product-detail.png" width="100%">
+</p>
 
 ---
 
@@ -174,9 +176,9 @@ Editorial beauty content experience.
 - Bridal Beauty
 - Luxury Beauty
 
-\<p align="center">
-&#x20; \<img src="./screenshots/journal.png" width="100%">
-\</p>
+<p align="center">
+  <img src="./screenshots/journal.png" width="100%">
+</p>
 
 ---
 
@@ -193,9 +195,9 @@ Personalized user experience.
 - Profile Image Upload
 - Session History
 
-\<p align="center">
-&#x20; \<img src="./screenshots/profile.png" width="100%">
-\</p>
+<p align="center">
+  <img src="./screenshots/profile.png" width="100%">
+</p>
 
 ---
 
@@ -232,9 +234,9 @@ Complete administrative management system.
 - Update Order Status
 - Monitor Orders
 
-\<p align="center">
-&#x20; \<img src="./screenshots/admin-dashboard.png" width="100%">
-\</p>
+<p align="center">
+  <img src="./screenshots/admin-dashboard.png" width="100%">
+</p>
 
 ---
 
@@ -251,9 +253,9 @@ Complete administrative management system.
                    │ REST API
                    ▼
 ┌────────────────────────────────────┐
-│          Backend API               │
+│            Backend API             │
 │       Node.js + Express.js          │
-│          TypeScript                │
+│             TypeScript             │
 └──────────────────┬─────────────────┘
                    │
         ┌──────────┼───────────┐
@@ -547,7 +549,7 @@ npm run dev
 
 ## 3. Setup Backend
 
-Open a separate terminal and navigate to the backend directory:
+Open a separate terminal from the repository root and navigate to the backend directory:
 
 ```bash
 cd aura/backend
@@ -591,7 +593,7 @@ The frontend is deployed on Vercel with production builds connected to the GitHu
 
 Live URL:
 
-[https://aura-pearl-six.vercel.app/](https://aura-pearl-six.vercel.app/)
+https://aura-pearl-six.vercel.app/
 
 ### Backend — Render
 
@@ -599,11 +601,11 @@ The Node.js and Express backend is deployed on Render.
 
 API URL:
 
-[https://aura-backend-rbpm.onrender.com](https://aura-backend-rbpm.onrender.com)
+https://aura-backend-rbpm.onrender.com
 
 Health Check:
 
-[https://aura-backend-rbpm.onrender.com/health](https://aura-backend-rbpm.onrender.com/health)
+https://aura-backend-rbpm.onrender.com/health
 
 ### Database — Neon
 
@@ -656,8 +658,8 @@ The AI concierge uses Groq's API for conversational AI inference.
 
 **Tejashree Venkatesh**
 
-GitHub: [https://github.com/tejashree2405](https://github.com/tejashree2405)
+GitHub: https://github.com/tejashree2405
 
-LinkedIn: [https://www.linkedin.com/in/tejashree-v/](https://www.linkedin.com/in/tejashree-v/)
+LinkedIn: https://www.linkedin.com/in/tejashree-v/
 
-Live Application: [https://aura-pearl-six.vercel.app/](https://aura-pearl-six.vercel.app/)
+Live Application: https://aura-pearl-six.vercel.app/
